@@ -1,0 +1,32 @@
+main{padding-block:110px 56px}
+.back{position:absolute;top:clamp(24px,5vh,60px);left:var(--gutter);background:transparent;color:white;padding:10px 0;font-size:1rem}
+.back:hover{background:none;color:var(--accent)}
+.back svg{width:21px;height:21px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+section{width:min(100%,430px)}
+.name{display:flex;align-items:center;gap:13px;font-weight:600;font-size:1.1rem}
+.name img{border-right:1px solid #ffffff75;padding-right:14px}
+h1{font-size:clamp(72px,min(10vw,17vh),158px);margin-block:22px 0}
+.links{margin-top:clamp(32px,6vh,56px)}
+.links .mail{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:0 16.5px;font-size:.925rem;font-weight:650;border:0;border-radius:99px;background:var(--accent);color:#061726}
+.links .mail:hover{background:#9afce5}
+.mail svg{width:16px;height:16px}
+.social{display:flex;align-items:center;width:min(100%,310px);box-sizing:border-box;margin-top:18px;background:rgba(4,25,37,.76);border:1px solid #ffffff40;backdrop-filter:blur(23px);-webkit-backdrop-filter:blur(23px);border-radius:21px;padding:8px}
+.social>*{display:grid;place-items:center;flex:1;min-height:48px;padding:0;color:#e5f4fa;background:none}
+.social a:hover,.social a:focus-visible{color:var(--accent);background:#ffffff12}
+.social svg{width:24px;height:24px}
+label{display:grid;gap:8px;margin-top:18px;font-size:.92rem}
+input,textarea{background:#01172899;border:1px solid #ffffff45;color:white;font:inherit;padding:14px;border-radius:14px;resize:vertical;min-width:0}
+.send{width:100%;margin-top:20px;border:0;background:var(--accent);color:#031625;font-weight:650}
+dialog p{font-size:.85rem;color:#cadbe3}
+@media(max-aspect-ratio:1/1),(max-width:860px) and (min-height:541px){
+ main{padding-block:36svh max(5svh,30px)}
+ h1{font-size:min(22vw,112px)}
+ .links{margin-top:32px}
+ .social{background:#123144dc}
+}
+@media(max-width:480px){
+ .name{font-size:1rem}
+}
+@media(max-height:540px) and (orientation:landscape){
+ main{padding-block:88px 30px}
+}

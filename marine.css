@@ -104,3 +104,8 @@ main {flex-direction:column;align-items:flex-start;justify-content:center;paddin
  .switch{width:100%;justify-content:space-around}
  #weather .events{font-size:.76rem}
 }
+
+main > .links {margin-top:18px}
+main > .links a {font-size:.925rem;gap:9px;padding:0 18px;min-height:44px}
+main > .links .arrow {display:block;width:16px;height:16px;margin:0}
+main > .links a:hover .arrow {transform:translateX(2px)}
