@@ -1,0 +1,106 @@
+#hour,.sources a {color:var(--accent)}
+#water .events,.forecast,#extremes {color:#cee2ea;font-size:.84rem}
+#water strong,.forecast strong,#extremes strong {margin-top:3px;font-variant-numeric:tabular-nums}
+:is(#marine,#conditions) {width:min(94%,540px);max-height:94svh;overflow:auto;overscroll-behavior:contain}
+:is(#marine,#conditions) h2 {font-size:clamp(1.18rem,4vw,1.55rem)}
+#days,.line,.forecast,#extremes,.sources {display:flex;align-items:center;justify-content:space-between;gap:6px}
+#days {margin-top:18px}
+#days button {flex:1;width:auto;font-size:.89rem;font-weight:600}
+#days [aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#062030}
+.line {margin-top:22px;font-size:.88rem;color:#c3dce6}
+.line h3 {margin:0;font-size:1.02rem;color:white;letter-spacing:-.02em}
+#hour {font-weight:650;font-size:1.04rem}
+#plot {margin:4px 0 10px;touch-action:pan-y;cursor:crosshair}
+#plot svg {width:100%;display:block;overflow:visible}
+#extremes strong,.forecast strong {font-size:clamp(.94rem,3.4vw,1.13rem)}
+#extremes small {display:block;margin-top:3px;font-size:.8rem}
+#extremes span:last-child,.forecast span:last-child{text-align:right}
+#extremes {border-bottom:1px solid #ffffff30;padding-bottom:17px}
+#at,#ahead {width:100%;margin:2px 0 6px;height:34px;accent-color:var(--accent);cursor:pointer}
+:is(#marine,#conditions) p {font-size:.8rem;line-height:1.45;margin:12px 0 0;text-align:left}
+.sources {border-top:1px solid #ffffff30;margin-top:14px;padding-top:12px;flex-wrap:wrap}
+.sources a {background:none;padding:3px 0;font-size:.87rem}
+.sources a:hover {text-decoration:underline}
+main {flex-direction:column;align-items:flex-start;justify-content:center;padding-block:clamp(96px,13vh,130px) 36px}
+.outlook {
+  margin-top:clamp(22px,3.6vh,38px);
+  width:clamp(338px,25vw,390px);box-sizing:border-box;
+  background:rgba(4,25,37,.76);border:1px solid #ffffff40;
+  backdrop-filter:blur(23px);-webkit-backdrop-filter:blur(23px);
+  border-radius:22px;overflow:hidden;user-select:none;-webkit-user-select:none;
+  touch-action:pan-y pinch-zoom;
+}
+.switch-head,.switch,.switch button,.location {display:flex;align-items:center}
+.switch-head {margin:0 18px;padding:12px 0;justify-content:space-between;border-bottom:1px solid #ffffff35}
+.location {font-size:.91rem;font-weight:600;gap:6px}
+.location svg,.switch svg {display:block;width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.switch {padding:3px;border-radius:30px;background:#00101e73}
+.switch button {position:relative;gap:5px;padding:7px 10px;line-height:1.2;color:#d4e8ef;background:transparent;border-radius:24px;font-size:.86rem;font-weight:600}
+.switch button::after {content:"";position:absolute;inset:-6px 0}
+.switch button[aria-pressed=true] {background:var(--accent);color:#051e2f}
+.switch button[aria-pressed=false]:hover {background:#ffffff18}
+.deck {overflow:hidden}
+.slides {display:flex;transition:transform .32s cubic-bezier(.22,.8,.2,1)}
+.outlook #daylight,.outlook #water,.outlook #weather {
+  position:static;flex:0 0 100%;margin:0;box-sizing:border-box;
+  min-width:0;border:0;padding:0 18px;background:none;backdrop-filter:none;
+  text-align:left;border-radius:0;
+}
+.outlook .slides button:focus-visible {outline-offset:-4px}
+.outlook .slides button:hover {background-color:#ffffff09!important}
+.outlook .events {border:none;margin:0;min-height:82px;padding:0;gap:6px}
+#water .events {align-items:flex-start;box-sizing:border-box;padding:12px 0 9px}
+#water strong {white-space:nowrap;font-size:1.08rem}
+#water small {font-weight:450;display:block;font-size:.75rem;color:#bdd4de;line-height:1.15}
+#water #when,#extremes .next-event,#extremes .next-event strong {color:var(--accent)}
+#chosen {display:block;padding:0 0 12px;text-align:center}
+.tides #chosen {display:none}
+@media(max-aspect-ratio:1/1),(max-width:860px) and (min-height:541px){
+ main {justify-content:end;padding-block:38svh max(4svh,25px)}
+ .outlook {width:min(100%,395px);margin-top:clamp(25px,5svh,60px);background:#123144dc}
+}
+@media(max-height:540px) and (orientation:landscape){
+ main{padding-block:74px 30px}
+ .outlook{width:min(100%,296px)}
+}
+@media(max-width:380px),(max-height:540px) and (orientation:landscape){
+ .switch-head{margin-inline:12px}
+ .switch button{padding-inline:7px;font-size:.8rem}
+ .location{font-size:.83rem;gap:3px}
+ .outlook #daylight,.outlook #water,.outlook #weather{padding-inline:12px}
+ #water strong {font-size:.96rem}
+ :is(#marine,#conditions) {padding:14px}
+ #days button,.sources a{font-size:.81rem}
+ .forecast,#extremes {font-size:.78rem}
+ .forecast strong,#extremes strong {font-size:.86rem}
+}
+@media(max-width:345px){.location svg{display:none}}
+@media(prefers-reduced-motion:reduce){.slides{transition:none}}
+
+.switch svg {display:none}
+.switch button {padding-inline:9px}
+.switch-head {margin-inline:14px}
+.location {font-size:.85rem;gap:4px}
+#weather .events {align-items:flex-start;padding-top:12px;box-sizing:border-box;color:#cee2ea;font-size:.84rem}
+#weather strong {font-size:1.08rem;margin-top:3px;white-space:nowrap}
+#weather small {display:block;color:#bdd4de;font-size:.73rem}
+#weather #tempSea,#waterReading,#forecastTime {color:var(--accent)}
+.observation {display:flex;justify-content:space-between;align-items:center;gap:8px;background:#64e9db10;border:1px solid #64e9db35;border-radius:16px;padding:16px;margin-top:20px;font-size:.87rem}
+.observation div:last-child {text-align:right}
+#waterReading {font-size:1.8rem;letter-spacing:-.04em}
+#observed {display:block;color:#bdd4de;font-size:.8rem;margin-top:4px}
+#conditions .forecast {display:grid;grid-template-columns:repeat(3,1fr);gap:18px 8px}
+#conditions .forecast span {text-align:left}
+#forecastTime {font-weight:600}
+@media(max-width:389px),(max-height:540px) and (orientation:landscape){
+ .location svg{display:none}
+ .switch-head{margin-inline:10px}
+ .switch button{font-size:.78rem;padding-inline:6px}
+ .location{font-size:.76rem}
+ #weather strong{font-size:.94rem}
+}
+@media(max-width:345px){
+ .location{display:none}
+ .switch{width:100%;justify-content:space-around}
+ #weather .events{font-size:.76rem}
+}
